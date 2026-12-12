@@ -6,7 +6,7 @@ Breadcrumbs adds a clickable folder path below the grid and the viewer in Falcon
 
 ## Installation
 
-Use a Falcon build that includes commit `d9dc3bc` or a later build with native footer support. Earlier builds require an HTML file and cannot load this plugin.
+Use a Falcon build that includes [native footer support](https://github.com/claudetoprod/falcon/commit/58ec1417618d8d1532a8b840e2a69e76cc02a903). Earlier builds require an HTML file and cannot load this plugin.
 
 1. [Download the plugin](https://github.com/claudetoprod/falcon-breadcrumbs/archive/refs/heads/main.zip) and extract the ZIP file.
 2. Keep the extracted project in a permanent location.
