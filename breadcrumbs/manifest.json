@@ -1,0 +1,17 @@
+{
+  "id": "com.claudetoprod.falcon.breadcrumbs",
+  "name": "Breadcrumbs",
+  "version": "1.0.0",
+  "falcon": {
+    "placement": "footer",
+    "footer": {
+      "segments": [
+        { "source": "scopePath", "navigate": true },
+        { "source": "viewerItem" }
+      ],
+      "separator": "chevron",
+      "height": 24,
+      "maxLabelWidth": 400
+    }
+  }
+}
